@@ -1,0 +1,12 @@
+{
+  "last_updated": "2026-06-25T12:53:20.320351+00:00",
+  "total_scanned": 25,
+  "total_failed": 0,
+  "buy_now_count": 9,
+  "watch_count": 13,
+  "other_count": 3,
+  "indices": [
+    "sp500",
+    "nasdaq100"
+  ]
+}

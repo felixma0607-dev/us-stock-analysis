@@ -1,0 +1,1464 @@
+[
+  {
+    "ticker": "AJG",
+    "name": "Arthur J. Gallagher & Co.",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 220.75999450683594,
+    "composite_score": 77.6,
+    "rating": "買入",
+    "category": "buy_now",
+    "fundamental_score": 77.1,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 61.3,
+    "risk_level": "中",
+    "valuation_score": 85.0,
+    "valuation_verdict": "低估",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 223.71534729003906,
+    "dist_pivot_pct": 1.3210326510910375,
+    "rsi": 60.422883665344905,
+    "trend_label": "盤整",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "杯柄形態 (Cup & Handle)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.1%，待放量突破 $220.90"
+      },
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 25%，柄深 9%，接近突破 $220.90"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $191.36 / $200.44，頸線 $206.72"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Arthur J. Gallagher & Co.（AJG）綜合評分 77.6/100，投資建議「買入」。基本面 77.1、估值 85.0（低估）、技術面 70.0（偏多）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:06.942042+00:00"
+  },
+  {
+    "ticker": "ALNY",
+    "name": "Alnylam Pharmaceuticals, Inc.",
+    "sector": "Healthcare",
+    "indices": [
+      "nasdaq100"
+    ],
+    "price": 294.05999755859375,
+    "composite_score": 71.3,
+    "rating": "買入",
+    "category": "buy_now",
+    "fundamental_score": 96.2,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 59.3,
+    "risk_level": "中",
+    "valuation_score": 50.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 339.4100036621094,
+    "dist_pivot_pct": 13.361422943992723,
+    "rsi": 51.2931966683598,
+    "trend_label": "盤整",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "杯柄形態 (Cup & Handle)"
+    ],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 33%，柄深 9%，接近突破 $305.06"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Alnylam Pharmaceuticals, Inc.（ALNY）綜合評分 71.3/100，投資建議「買入」。基本面 96.2、估值 50.0（合理）、技術面 55.0（中性）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:20.320156+00:00"
+  },
+  {
+    "ticker": "AFL",
+    "name": "Aflac Incorporated",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 117.75,
+    "composite_score": 69.4,
+    "rating": "買入",
+    "category": "buy_now",
+    "fundamental_score": 67.8,
+    "technical_score": 75.0,
+    "technical_signal": "偏多",
+    "risk_score": 71.5,
+    "risk_level": "低",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 45,
+    "vcp_verdict": "部分成立",
+    "vcp_match": false,
+    "pivot": 118.79000091552734,
+    "dist_pivot_pct": 0.8754953342132711,
+    "rsi": 55.868739565875345,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)",
+      "50 日均線回踩"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "平底突破 (Base Breakout)",
+      "VCP 波動收縮"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.9%，待放量突破 $118.79"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $112.30 / $112.11，頸線 $118.06"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 6.0%，接近箱頂 $118.79"
+      },
+      {
+        "name": "50 日均線回踩",
+        "signal": "買入",
+        "detail": "價格在 SMA50 ($115.13) 附近獲支撐"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "觀察",
+        "detail": "評分 45/100，部分條件成立"
+      }
+    ],
+    "summary": "Aflac Incorporated（AFL）綜合評分 69.4/100，投資建議「買入」。基本面 67.8、估值 60.0（合理）、技術面 75.0（偏多）、VCP 部分成立（45/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:57.614902+00:00"
+  },
+  {
+    "ticker": "ALB",
+    "name": "Albemarle Corporation",
+    "sector": "Materials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 170.89999389648438,
+    "composite_score": 67.2,
+    "rating": "買入",
+    "category": "buy_now",
+    "fundamental_score": 79.9,
+    "technical_score": 35.0,
+    "technical_signal": "偏空",
+    "risk_score": 50.8,
+    "risk_level": "中",
+    "valuation_score": 75.0,
+    "valuation_verdict": "低估",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 196.0500030517578,
+    "dist_pivot_pct": 12.828364582393684,
+    "rsi": 48.95626574679165,
+    "trend_label": "盤整",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "多頭排列"
+    ],
+    "patterns": [
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $155.16 / $161.71，頸線 $174.95"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Albemarle Corporation（ALB）綜合評分 67.2/100，投資建議「買入」。基本面 79.9、估值 75.0（低估）、技術面 35.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:11.739728+00:00"
+  },
+  {
+    "ticker": "ABNB",
+    "name": "Airbnb, Inc.",
+    "sector": "Consumer Discretionary",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 234.88999938964844,
+    "composite_score": 62.4,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 73.6,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 73.2,
+    "risk_level": "低",
+    "valuation_score": 40.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 234.88999938964844,
+    "dist_pivot_pct": 0.0,
+    "rsi": 66.08950120515593,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "杯柄形態 (Cup & Handle)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "價格過 20 日高但量能未放大，留意假突破"
+      },
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 14%，柄深 8%，接近突破 $234.89"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $204.67 / $197.38，頸線 $210.65"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Airbnb, Inc.（ABNB）綜合評分 62.4/100，投資建議「持有」。基本面 73.6、估值 40.0（合理）、技術面 70.0（偏多）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:30.707274+00:00"
+  },
+  {
+    "ticker": "ADI",
+    "name": "Analog Devices, Inc.",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 75.08000183105469,
+    "composite_score": 61.0,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 86.9,
+    "technical_score": 30.0,
+    "technical_signal": "偏空",
+    "risk_score": 68.1,
+    "risk_level": "低",
+    "valuation_score": 35.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 84.11000061035156,
+    "dist_pivot_pct": 10.735939500380336,
+    "rsi": 39.902292646800255,
+    "trend_label": "盤整",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "多頭排列"
+    ],
+    "patterns": [
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Analog Devices, Inc.（ADI）綜合評分 61.0/100，投資建議「持有」。基本面 86.9、估值 35.0（高估）、技術面 30.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:43.891508+00:00"
+  },
+  {
+    "ticker": "ADSK",
+    "name": "Autodesk, Inc.",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 192.61000061035156,
+    "composite_score": 60.8,
+    "rating": "持有",
+    "category": "other",
+    "fundamental_score": 76.2,
+    "technical_score": 30.0,
+    "technical_signal": "偏空",
+    "risk_score": 60.9,
+    "risk_level": "中",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 251.0399932861328,
+    "dist_pivot_pct": 23.275172975798856,
+    "rsi": 31.398897366175973,
+    "trend_label": "強勢空頭",
+    "buy_patterns": [],
+    "watch_patterns": [],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Autodesk, Inc.（ADSK）綜合評分 60.8/100，投資建議「持有」。基本面 76.2、估值 60.0（合理）、技術面 30.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:48.874058+00:00"
+  },
+  {
+    "ticker": "AIG",
+    "name": "American International Group, Inc.",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 263.82000732421875,
+    "composite_score": 59.2,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 41.0,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 74.6,
+    "risk_level": "低",
+    "valuation_score": 85.0,
+    "valuation_verdict": "低估",
+    "vcp_score": 45,
+    "vcp_verdict": "部分成立",
+    "vcp_match": false,
+    "pivot": 265.29998779296875,
+    "dist_pivot_pct": 0.5578516912352546,
+    "rsi": 65.73644093781662,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)",
+      "VCP 波動收縮"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.6%，待放量突破 $265.30"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 13%，柄深 7%，接近突破 $265.30"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 13.9%，接近箱頂 $265.30"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "觀察",
+        "detail": "評分 45/100，部分條件成立"
+      }
+    ],
+    "summary": "American International Group, Inc.（AIG）綜合評分 59.2/100，投資建議「持有」。基本面 41.0、估值 85.0（低估）、技術面 70.0（偏多）、VCP 部分成立（45/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:02.525375+00:00"
+  },
+  {
+    "ticker": "ALLE",
+    "name": "Allegion plc",
+    "sector": "Industrials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 134.0,
+    "composite_score": 58.1,
+    "rating": "持有",
+    "category": "buy_now",
+    "fundamental_score": 57.1,
+    "technical_score": 75.0,
+    "technical_signal": "偏多",
+    "risk_score": 68.6,
+    "risk_level": "低",
+    "valuation_score": 50.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 10,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 147.79075622558594,
+    "dist_pivot_pct": 9.331271168635135,
+    "rsi": 53.68464836449529,
+    "trend_label": "盤整",
+    "buy_patterns": [
+      "雙底 (W 底)",
+      "50 日均線回踩"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.6%，待放量突破 $134.87"
+      },
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 26%，柄深 6%，接近突破 $134.87"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $125.13 / $127.11，頸線 $131.07"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 8.9%，接近箱頂 $136.25"
+      },
+      {
+        "name": "50 日均線回踩",
+        "signal": "買入",
+        "detail": "價格在 SMA50 ($133.97) 附近獲支撐"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 10/100"
+      }
+    ],
+    "summary": "Allegion plc（ALLE）綜合評分 58.1/100，投資建議「持有」。基本面 57.1、估值 50.0（合理）、技術面 75.0（偏多）、VCP 不符合（10/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:16.589228+00:00"
+  },
+  {
+    "ticker": "A",
+    "name": "Agilent Technologies, Inc.",
+    "sector": "Health Care",
+    "indices": [
+      "sp500"
+    ],
+    "price": 131.6300048828125,
+    "composite_score": 57.8,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 61.7,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 64.9,
+    "risk_level": "低",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 138.3699951171875,
+    "dist_pivot_pct": 4.870991162980679,
+    "rsi": 58.21773442057925,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "杯柄形態 (Cup & Handle)"
+    ],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 26%，柄深 10%，接近突破 $138.37"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $111.30 / $110.57，頸線 $118.65"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Agilent Technologies, Inc.（A）綜合評分 57.8/100，投資建議「持有」。基本面 61.7、估值 60.0（合理）、技術面 55.0（中性）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:26.622578+00:00"
+  },
+  {
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 129.14999389648438,
+    "composite_score": 57.3,
+    "rating": "持有",
+    "category": "other",
+    "fundamental_score": 69.3,
+    "technical_score": 40.0,
+    "technical_signal": "偏空",
+    "risk_score": 47.6,
+    "risk_level": "中",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 199.6370086669922,
+    "dist_pivot_pct": 35.3075891294709,
+    "rsi": 24.71496016644936,
+    "trend_label": "強勢空頭",
+    "buy_patterns": [],
+    "watch_patterns": [],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Adobe Inc.（ADBE）綜合評分 57.3/100，投資建議「持有」。基本面 69.3、估值 60.0（合理）、技術面 40.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:39.510736+00:00"
+  },
+  {
+    "ticker": "ADP",
+    "name": "Automatic Data Processing, Inc.",
+    "sector": "Industrials",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 219.86000061035156,
+    "composite_score": 55.8,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 58.8,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 62.9,
+    "risk_level": "中",
+    "valuation_score": 50.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 231.97999572753906,
+    "dist_pivot_pct": 5.224586317960992,
+    "rsi": 49.55712607414495,
+    "trend_label": "盤整",
+    "buy_patterns": [],
+    "watch_patterns": [],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Automatic Data Processing, Inc.（ADP）綜合評分 55.8/100，投資建議「持有」。基本面 58.8、估值 50.0（合理）、技術面 55.0（中性）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:48.927755+00:00"
+  },
+  {
+    "ticker": "ABT",
+    "name": "Abbott Laboratories",
+    "sector": "Health Care",
+    "indices": [
+      "sp500"
+    ],
+    "price": 90.48999786376953,
+    "composite_score": 55.7,
+    "rating": "持有",
+    "category": "buy_now",
+    "fundamental_score": 53.5,
+    "technical_score": 75.0,
+    "technical_signal": "偏多",
+    "risk_score": 62.5,
+    "risk_level": "低",
+    "valuation_score": 50.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 10,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 102.91435241699219,
+    "dist_pivot_pct": 12.072518809505981,
+    "rsi": 54.20698808799337,
+    "trend_label": "盤整",
+    "buy_patterns": [
+      "雙底 (W 底)",
+      "50 日均線回踩"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.8%，待放量突破 $91.25"
+      },
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 35%，柄深 5%，接近突破 $91.25"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $82.56 / $85.60，頸線 $88.82"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 10.5%，接近箱頂 $91.25"
+      },
+      {
+        "name": "50 日均線回踩",
+        "signal": "買入",
+        "detail": "價格在 SMA50 ($89.42) 附近獲支撐"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 10/100"
+      }
+    ],
+    "summary": "Abbott Laboratories（ABT）綜合評分 55.7/100，投資建議「持有」。基本面 53.5、估值 50.0（合理）、技術面 75.0（偏多）、VCP 不符合（10/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:35.152014+00:00"
+  },
+  {
+    "ticker": "AIZ",
+    "name": "Assurant, Inc.",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 263.82000732421875,
+    "composite_score": 55.3,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 39.2,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 74.6,
+    "risk_level": "低",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 45,
+    "vcp_verdict": "部分成立",
+    "vcp_match": false,
+    "pivot": 265.29998779296875,
+    "dist_pivot_pct": 0.5578516912352546,
+    "rsi": 65.73644093781662,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)",
+      "VCP 波動收縮"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.6%，待放量突破 $265.30"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 13%，柄深 7%，接近突破 $265.30"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 13.9%，接近箱頂 $265.30"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "觀察",
+        "detail": "評分 45/100，部分條件成立"
+      }
+    ],
+    "summary": "Assurant, Inc.（AIZ）綜合評分 55.3/100，投資建議「持有」。基本面 39.2、估值 60.0（合理）、技術面 70.0（偏多）、VCP 部分成立（45/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:02.564610+00:00"
+  },
+  {
+    "ticker": "ALL",
+    "name": "The Allstate Corporation",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 233.5399932861328,
+    "composite_score": 55.1,
+    "rating": "持有",
+    "category": "buy_now",
+    "fundamental_score": 41.2,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 72.3,
+    "risk_level": "低",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 35,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 233.5399932861328,
+    "dist_pivot_pct": 0.0,
+    "rsi": 68.83602703127539,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "Pivot 突破",
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "多頭排列",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "買入",
+        "detail": "突破 20 日高 $233.54，成交量放大"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $211.22 / $205.01，頸線 $223.40"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 13.9%，接近箱頂 $233.54"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 35/100"
+      }
+    ],
+    "summary": "The Allstate Corporation（ALL）綜合評分 55.1/100，投資建議「持有」。基本面 41.2、估值 60.0（合理）、技術面 70.0（偏多）、VCP 不符合（35/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:16.542998+00:00"
+  },
+  {
+    "ticker": "ABBV",
+    "name": "AbbVie Inc.",
+    "sector": "Health Care",
+    "indices": [
+      "sp500"
+    ],
+    "price": 144.39999389648438,
+    "composite_score": 53.3,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 62.7,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 58.4,
+    "risk_level": "中",
+    "valuation_score": 25.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 35,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 144.39999389648438,
+    "dist_pivot_pct": 0.0,
+    "rsi": 63.36264077474626,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "價格過 20 日高但量能未放大，留意假突破"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 13%，柄深 11%，接近突破 $144.40"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $131.16 / $129.10，頸線 $137.87"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 11.9%，接近箱頂 $144.40"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 35/100"
+      }
+    ],
+    "summary": "AbbVie Inc.（ABBV）綜合評分 53.3/100，投資建議「持有」。基本面 62.7、估值 25.0（高估）、技術面 70.0（偏多）、VCP 不符合（35/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:30.727708+00:00"
+  },
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 131.6300048828125,
+    "composite_score": 52.9,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 64.4,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 64.9,
+    "risk_level": "低",
+    "valuation_score": 25.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 138.3699951171875,
+    "dist_pivot_pct": 4.870991162980679,
+    "rsi": 58.21773442057925,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "杯柄形態 (Cup & Handle)"
+    ],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 26%，柄深 10%，接近突破 $138.37"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $111.30 / $110.57，頸線 $118.65"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Apple Inc.（AAPL）綜合評分 52.9/100，投資建議「持有」。基本面 64.4、估值 25.0（高估）、技術面 55.0（中性）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:26.581312+00:00"
+  },
+  {
+    "ticker": "ACN",
+    "name": "Accenture plc",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500"
+    ],
+    "price": 196.57000732421875,
+    "composite_score": 52.7,
+    "rating": "持有",
+    "category": "other",
+    "fundamental_score": 50.4,
+    "technical_score": 30.0,
+    "technical_signal": "偏空",
+    "risk_score": 46.7,
+    "risk_level": "中",
+    "valuation_score": 85.0,
+    "valuation_verdict": "低估",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 274.0299987792969,
+    "dist_pivot_pct": 28.266975075770528,
+    "rsi": 29.635347501586082,
+    "trend_label": "強勢空頭",
+    "buy_patterns": [],
+    "watch_patterns": [],
+    "patterns": [
+      {
+        "name": "空頭排列",
+        "signal": "回避",
+        "detail": "SMA50 < SMA200，中期趨勢向下"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Accenture plc（ACN）綜合評分 52.7/100，投資建議「持有」。基本面 50.4、估值 85.0（低估）、技術面 30.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:39.521050+00:00"
+  },
+  {
+    "ticker": "ACGL",
+    "name": "Arch Capital Group Ltd.",
+    "sector": "Financials",
+    "indices": [
+      "sp500"
+    ],
+    "price": 94.91999816894531,
+    "composite_score": 49.9,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 27.3,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 68.9,
+    "risk_level": "低",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 25,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 98.8499984741211,
+    "dist_pivot_pct": 3.975721159170938,
+    "rsi": 60.20349103092015,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "50 日均線回踩"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "價格過 20 日高但量能未放大，留意假突破"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 10.5%，接近箱頂 $96.84"
+      },
+      {
+        "name": "50 日均線回踩",
+        "signal": "買入",
+        "detail": "價格在 SMA50 ($93.69) 附近獲支撐"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 25/100"
+      }
+    ],
+    "summary": "Arch Capital Group Ltd.（ACGL）綜合評分 49.9/100，投資建議「持有」。基本面 27.3、估值 60.0（合理）、技術面 70.0（偏多）、VCP 不符合（25/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:35.102087+00:00"
+  },
+  {
+    "ticker": "ALGN",
+    "name": "Align Technology, Inc.",
+    "sector": "Health Care",
+    "indices": [
+      "sp500"
+    ],
+    "price": 170.89999389648438,
+    "composite_score": 49.1,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 56.0,
+    "technical_score": 35.0,
+    "technical_signal": "偏空",
+    "risk_score": 50.8,
+    "risk_level": "中",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 0,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 196.0500030517578,
+    "dist_pivot_pct": 12.828364582393684,
+    "rsi": 48.95626574679165,
+    "trend_label": "盤整",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "多頭排列"
+    ],
+    "patterns": [
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $155.16 / $161.71，頸線 $174.95"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 0/100"
+      }
+    ],
+    "summary": "Align Technology, Inc.（ALGN）綜合評分 49.1/100，投資建議「持有」。基本面 56.0、估值 60.0（合理）、技術面 35.0（偏空）、VCP 不符合（0/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:11.695219+00:00"
+  },
+  {
+    "ticker": "ADM",
+    "name": "Archer-Daniels-Midland Company",
+    "sector": "Consumer Staples",
+    "indices": [
+      "sp500"
+    ],
+    "price": 413.1600036621094,
+    "composite_score": 46.2,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 33.3,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 57.5,
+    "risk_level": "高",
+    "valuation_score": 65.0,
+    "valuation_verdict": "低估",
+    "vcp_score": 35,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 445.4800109863281,
+    "dist_pivot_pct": 7.255097092383492,
+    "rsi": 50.19820097766114,
+    "trend_label": "盤整",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "多頭排列"
+    ],
+    "patterns": [
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 35/100"
+      }
+    ],
+    "summary": "Archer-Daniels-Midland Company（ADM）綜合評分 46.2/100，投資建議「持有」。基本面 33.3、估值 65.0（低估）、技術面 55.0（中性）、VCP 不符合（35/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:43.851780+00:00"
+  },
+  {
+    "ticker": "AES",
+    "name": "The AES Corporation",
+    "sector": "Utilities",
+    "indices": [
+      "sp500"
+    ],
+    "price": 14.680000305175781,
+    "composite_score": 45.8,
+    "rating": "持有",
+    "category": "buy_now",
+    "fundamental_score": 34.9,
+    "technical_score": 55.0,
+    "technical_signal": "中性",
+    "risk_score": 53.6,
+    "risk_level": "中",
+    "valuation_score": 60.0,
+    "valuation_verdict": "合理",
+    "vcp_score": 75,
+    "vcp_verdict": "符合 VCP",
+    "vcp_match": true,
+    "pivot": 14.729999542236328,
+    "dist_pivot_pct": 0.33943814402153016,
+    "rsi": 57.65379858557552,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)",
+      "50 日均線回踩",
+      "VCP 波動收縮"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "杯柄形態 (Cup & Handle)",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "距 20 日高點 0.3%，待放量突破 $14.73"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "杯柄形態 (Cup & Handle)",
+        "signal": "觀察",
+        "detail": "杯深 15%，柄深 1%，接近突破 $14.73"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $13.98 / $13.83，頸線 $14.06"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 3.1%，接近箱頂 $14.73"
+      },
+      {
+        "name": "50 日均線回踩",
+        "signal": "買入",
+        "detail": "價格在 SMA50 ($14.50) 附近獲支撐"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "買入",
+        "detail": "評分 75/100，Pivot $14.73"
+      }
+    ],
+    "summary": "The AES Corporation（AES）綜合評分 45.8/100，投資建議「持有」。基本面 34.9、估值 60.0（合理）、技術面 55.0（中性）、VCP 符合 VCP（75/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:57.686647+00:00"
+  },
+  {
+    "ticker": "AEE",
+    "name": "Ameren Corporation",
+    "sector": "Utilities",
+    "indices": [
+      "sp500"
+    ],
+    "price": 113.31999969482422,
+    "composite_score": 45.5,
+    "rating": "持有",
+    "category": "watch",
+    "fundamental_score": 37.3,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 73.5,
+    "risk_level": "低",
+    "valuation_score": 35.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 45,
+    "vcp_verdict": "部分成立",
+    "vcp_match": false,
+    "pivot": 113.51981353759766,
+    "dist_pivot_pct": 0.1760167115736667,
+    "rsi": 63.63894108228397,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "雙底 (W 底)"
+    ],
+    "watch_patterns": [
+      "Pivot 突破",
+      "多頭排列",
+      "平底突破 (Base Breakout)",
+      "VCP 波動收縮"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "觀察",
+        "detail": "價格過 20 日高但量能未放大，留意假突破"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $105.62 / $104.35，頸線 $110.51"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 8.6%，接近箱頂 $113.32"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "觀察",
+        "detail": "評分 45/100，部分條件成立"
+      }
+    ],
+    "summary": "Ameren Corporation（AEE）綜合評分 45.5/100，投資建議「持有」。基本面 37.3、估值 35.0（高估）、技術面 70.0（偏多）、VCP 部分成立（45/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:53.376662+00:00"
+  },
+  {
+    "ticker": "AEP",
+    "name": "American Electric Power Company, Inc.",
+    "sector": "Utilities",
+    "indices": [
+      "sp500",
+      "nasdaq100"
+    ],
+    "price": 134.9600067138672,
+    "composite_score": 42.3,
+    "rating": "減碼",
+    "category": "buy_now",
+    "fundamental_score": 39.8,
+    "technical_score": 70.0,
+    "technical_signal": "偏多",
+    "risk_score": 73.9,
+    "risk_level": "低",
+    "valuation_score": 15.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 60,
+    "vcp_verdict": "符合 VCP",
+    "vcp_match": true,
+    "pivot": 136.1611328125,
+    "dist_pivot_pct": 0.8821358002997942,
+    "rsi": 64.13403083353694,
+    "trend_label": "強勢多頭",
+    "buy_patterns": [
+      "Pivot 突破",
+      "雙底 (W 底)",
+      "VCP 波動收縮"
+    ],
+    "watch_patterns": [
+      "多頭排列",
+      "平底突破 (Base Breakout)"
+    ],
+    "patterns": [
+      {
+        "name": "Pivot 突破",
+        "signal": "買入",
+        "detail": "突破 20 日高 $134.96，成交量放大"
+      },
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "雙底 (W 底)",
+        "signal": "買入",
+        "detail": "兩底 $125.15 / $123.79，頸線 $131.59"
+      },
+      {
+        "name": "平底突破 (Base Breakout)",
+        "signal": "觀察",
+        "detail": "35 日整理振幅 9.9%，接近箱頂 $136.05"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "買入",
+        "detail": "評分 60/100，Pivot $136.16"
+      }
+    ],
+    "summary": "American Electric Power Company, Inc.（AEP）綜合評分 42.3/100，投資建議「減碼」。基本面 39.8、估值 15.0（高估）、技術面 70.0（偏多）、VCP 符合 VCP（60/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:52:53.257611+00:00"
+  },
+  {
+    "ticker": "AKAM",
+    "name": "Akamai Technologies, Inc.",
+    "sector": "Information Technology",
+    "indices": [
+      "sp500"
+    ],
+    "price": 119.4800033569336,
+    "composite_score": 40.9,
+    "rating": "減碼",
+    "category": "watch",
+    "fundamental_score": 58.4,
+    "technical_score": 30.0,
+    "technical_signal": "偏空",
+    "risk_score": 56.9,
+    "risk_level": "中",
+    "valuation_score": 25.0,
+    "valuation_verdict": "高估",
+    "vcp_score": 15,
+    "vcp_verdict": "不符合",
+    "vcp_match": false,
+    "pivot": 161.13999938964844,
+    "dist_pivot_pct": 25.853292907106134,
+    "rsi": 34.8387609122767,
+    "trend_label": "盤整",
+    "buy_patterns": [],
+    "watch_patterns": [
+      "多頭排列"
+    ],
+    "patterns": [
+      {
+        "name": "多頭排列",
+        "signal": "偏多",
+        "detail": "SMA50 > SMA200，中期趨勢向上"
+      },
+      {
+        "name": "VCP 波動收縮",
+        "signal": "不符合",
+        "detail": "評分 15/100"
+      }
+    ],
+    "summary": "Akamai Technologies, Inc.（AKAM）綜合評分 40.9/100，投資建議「減碼」。基本面 58.4、估值 25.0（高估）、技術面 30.0（偏空）、VCP 不符合（15/100）。",
+    "light": true,
+    "scanned_at": "2026-06-25T12:53:06.860931+00:00"
+  }
+]
